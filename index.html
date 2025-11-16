@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta tags for character encoding and responsive design -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon Search App</title>
+    <!-- Link to external CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main container for the entire application -->
+    <div class="container">
+        <!-- Page heading -->
+        <h1>Pokémon Search</h1>
+        
+        <!-- Input section: contains search field and button -->
+        <div class="input-section">
+            <!-- Text input for user to enter Pokémon name -->
+            <input type="text" id="char_name" placeholder="Enter Pokémon name...">
+            <!-- Button to trigger search (now works on real-time input) -->
+            <button id="search" type="button">Search</button>
+        </div>
+        
+        <!-- Result section: displays fetched Pokémon image and name -->
+        <div class="result-section">
+            <!-- Image that displays the Pokémon sprite from the API -->
+            <img src="" alt="image here" id="image">
+            <!-- Heading to display the Pokémon name in uppercase -->
+            <h3 id="pokemon-name"></h3>
+        </div>
+    </div>
+    
+    <!-- Link to JavaScript file that handles all interactivity -->
+    <script src="script.js"></script>
+</body>
+</html>

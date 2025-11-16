@@ -1,0 +1,207 @@
+/* ===== RESET AND BASE STYLES ===== */
+* {
+    /* Remove default margins and padding from all elements */
+    margin: 0;
+    padding: 0;
+    /* Use border-box sizing for easier layout calculations */
+    box-sizing: border-box;
+    /* Set consistent font across the application */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ===== BODY STYLES ===== */
+body {
+    /* Set background image with fallback color */
+    background-image: url('background.png');
+    /* Make background image cover entire viewport */
+    background-size: cover;
+    /* Center the background image */
+    background-position: center;
+    /* Keep background fixed when scrolling */
+    background-attachment: fixed;
+    /* Fallback color if image doesn't load */
+    background-color: #667eea;
+    /* Make body at least full height of viewport */
+    min-height: 100vh;
+    /* Use flexbox to center content */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Add padding for smaller screens */
+    padding: 20px;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container {
+    /* White background for card effect */
+    background: white;
+    /* Rounded corners for modern look */
+    border-radius: 20px;
+    /* Internal spacing */
+    padding: 40px;
+    /* Drop shadow for depth */
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    /* Maximum width constraint */
+    max-width: 500px;
+    /* Make container responsive */
+    width: 100%;
+    /* Center all text inside container */
+    text-align: center;
+}
+
+/* ===== HEADING STYLES ===== */
+h1 {
+    /* Dark gray text color */
+    color: #333;
+    /* Space below heading */
+    margin-bottom: 30px;
+    /* Large font size for main title */
+    font-size: 2.5em;
+    /* Gradient background (purple to darker purple) */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    /* Apply gradient to text (requires vendor prefixes) */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ===== INPUT SECTION (SEARCH BAR CONTAINER) ===== */
+.input-section {
+    /* Use flexbox for side-by-side layout */
+    display: flex;
+    /* Space between input and button */
+    gap: 10px;
+    /* Space below input section */
+    margin-bottom: 30px;
+    /* Allow wrapping on small screens */
+    flex-wrap: wrap;
+    /* Center items horizontally */
+    justify-content: center;
+}
+
+/* ===== INPUT AND BUTTON SHARED STYLES ===== */
+input, button {
+    /* Internal spacing */
+    padding: 12px 20px;
+    /* Text size inside inputs/buttons */
+    font-size: 1em;
+    /* Purple border */
+    border: 2px solid #667eea;
+    /* Rounded corners */
+    border-radius: 10px;
+    /* Smooth animation for state changes */
+    transition: all 0.3s ease;
+}
+
+/* ===== INPUT FIELD STYLES ===== */
+input {
+    /* Take up remaining space in flex container */
+    flex: 1;
+    /* Minimum width on small screens */
+    min-width: 200px;
+    /* Light blue background */
+    background-color: #f0f4ff;
+    /* Dark text color */
+    color: #333;
+}
+
+/* Input field when user clicks on it (focused state) */
+input:focus {
+    /* Remove default browser outline */
+    outline: none;
+    /* Darker purple border when focused */
+    border-color: #764ba2;
+    /* Change to white background when focused */
+    background-color: white;
+    /* Add subtle glow effect */
+    box-shadow: 0 0 10px rgba(102, 126, 234, 0.3);
+}
+
+/* Placeholder text (the "Enter Pokémon name..." text) */
+input::placeholder {
+    /* Light gray color for placeholder */
+    color: #999;
+}
+
+/* ===== BUTTON STYLES ===== */
+button {
+    /* Purple gradient background */
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    /* White text */
+    color: white;
+    /* Bold text for emphasis */
+    font-weight: bold;
+    /* Show pointer cursor on hover */
+    cursor: pointer;
+    /* Remove default button border */
+    border: none;
+    /* Minimum width for button */
+    min-width: 120px;
+}
+
+/* Button hover effect (when mouse is over it) */
+button:hover {
+    /* Move button up slightly for "lifting" effect */
+    transform: translateY(-2px);
+    /* Add shadow underneath button */
+    box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+}
+
+/* Button active effect (when clicked) */
+button:active {
+    /* Return button to normal position when clicked */
+    transform: translateY(0);
+}
+
+/* ===== RESULT SECTION (POKEMON DISPLAY AREA) ===== */
+.result-section {
+    /* Stack items vertically */
+    display: flex;
+    flex-direction: column;
+    /* Center items horizontally */
+    align-items: center;
+    /* Space between image and name */
+    gap: 20px;
+    /* Space above result section */
+    margin-top: 30px;
+    /* Reserve space for image even if empty */
+    min-height: 350px;
+    /* Center items vertically */
+    justify-content: center;
+}
+
+/* ===== POKEMON IMAGE STYLES ===== */
+img {
+    /* Fixed image dimensions */
+    width: 300px;
+    height: 280px;
+    /* Keep image proportions while fitting in container */
+    object-fit: contain;
+    /* Add subtle shadow below image */
+    filter: drop-shadow(0 10px 20px rgba(102, 126, 234, 0.2));
+    /* Smooth animation for scale effect */
+    transition: all 0.3s ease;
+}
+
+/* Image hover effect (when mouse hovers over image) */
+img:hover {
+    /* Slightly enlarge image on hover */
+    transform: scale(1.05);
+}
+
+/* ===== POKEMON NAME HEADING STYLES ===== */
+h3 {
+    /* Purple text color */
+    color: #764ba2;
+    /* Large font size for pokemon name */
+    font-size: 1.8em;
+    /* Space above heading */
+    margin-top: 10px;
+    /* Add spacing between letters */
+    letter-spacing: 2px;
+    /* Semi-bold font weight */
+    font-weight: 600;
+}
+
+
+
